@@ -4,14 +4,14 @@ A real-time embedded safety system built using the ARM7 LPC2129 microcontroller.
 # 1.Problem Statement
 Industrial floors and manufacturing units face sudden safety hazards that can cause severe equipment damage or endanger workers if not caught immediately:
 
-## • Delayed Hazard Detection:
+• Delayed Hazard Detection:
 Sudden risks like gas leaks, fire outbreaks, overheating machinery, and abnormal vibrations often go unnoticed until major damage occurs.
 
-## • Reliance on Manual Checks: 
+• Reliance on Manual Checks: 
 Manual inspection is slow, prone to human error, and cannot monitor multiple parameters continuously in real time.
 
-## • Lack of Instant Local Alerts:
+• Lack of Instant Local Alerts:
 Without immediate audio-visual warnings and live status logging, workers lose critical response time during emergencies.
 
-## • Need for a Low-Cost Embedded Solution: 
+• Need for a Low-Cost Embedded Solution: 
 Industries need a simple, reliable, and affordable microcontroller-based system to detect multiple hazards early and trigger instant alerts without heavy infrastructure.
