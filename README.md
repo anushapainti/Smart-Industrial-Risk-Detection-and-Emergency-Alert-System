@@ -1,1 +1,1 @@
-# Smart-Industrial-Risk-Detection-and-Emergency-Alert-System-
+# Smart Industrial Risk Detection and Emergency Alert System
